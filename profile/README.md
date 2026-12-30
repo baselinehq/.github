@@ -1,14 +1,8 @@
-# baselinehq.cloud
+# CostGraph
 
-Modern solutions for infrastructure teams. We provide cutting-edge tools and services designed to help infrastructure teams optimize their cloud operations, reduce costs, and improve efficiency.
+The verification layer for infrastructure.
 
-## Our Flagship Product: CostGraph
+CostGraph maps what you run, how it connects, who owns it and what it costs, across cloud, Kubernetes, on-prem machines, AI and SaaS. GraphAI, its AI agent, uses that map to find what changed, explain it, fix it and verify the result.
 
-Visit [costgraph.baselinehq.cloud](https://costgraph.baselinehq.cloud/) to discover our flagship cost management solution.
-
-CostGraph is a comprehensive platform for:
-- **Pricing Analysis**: Get detailed insights into your cloud pricing structures
-- **Billing Management**: Streamline and understand your cloud billing across multiple providers
-- **Cost Reduction**: Identify opportunities to optimize spending and reduce infrastructure costs
-
-Transform how your team manages cloud costs with intelligent insights and actionable recommendations.
+- Website: [costgraph.ai](https://costgraph.ai)
+- Documentation: [docs.costgraph.ai](https://docs.costgraph.ai)
